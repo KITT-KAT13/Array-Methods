@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <marquee direction="Right>"><H1>Mapping in JS</H1></marquee> 
+  <p>Multiplying elements</p>
+  <p id="product"></p>
+  <script>
+    var numbers = [23,56,77,87,40,23,45,64]
+
+
+    function myfunction(num){
+        return num *10;
+
+    }
+    var newarray = numbers.map(myfunction);
+    document.getElementById("product").innerHTML = newarray;
+  </script>
+</body>
+</html>
